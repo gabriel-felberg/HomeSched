@@ -231,6 +231,7 @@ button:disabled { cursor: not-allowed; }
 .landing-header-cta:hover { transform: translateY(-2px); background: #096957; }
 .landing-footer { overflow: hidden; background: radial-gradient(ellipse at 10% 0%, #1d5786 0%, transparent 44%), #102744; color: #fff; }
 .landing-footer-top { position: relative; }
+.landing-footer .landing-brand img { filter: brightness(0) invert(1); }
 .landing-footer-heading { font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #a7f3d0; }
 .landing-footer-link { transition: color 160ms ease; }
 .landing-footer-link:hover { color: #fff; }
