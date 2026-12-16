@@ -42,6 +42,10 @@ export function SignupForm() {
         }
       });
       if (error) {
+        if (error.code === "user_already_exists") {
+          setMessage("Já existe uma conta com este e-mail. Entre na sua conta ou redefina a senha.");
+          return;
+        }
         setMessage("Não foi possível criar a conta. Verifique o e-mail, os requisitos da senha e se o cadastro está habilitado no Supabase.");
         return;
       }
